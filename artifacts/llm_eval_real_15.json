@@ -1,0 +1,420 @@
+{
+  "question_count": 15,
+  "mode": "llm",
+  "model": "deepseek-chat",
+  "scoring": {
+    "exact": "严格子串匹配",
+    "normalized": "去除 Markdown/千分位/空白后匹配",
+    "fact_check": "同句数值+关键词事实核对（容忍措辞与排版差异）"
+  },
+  "metrics": {
+    "exact": {
+      "retrieval_hit_rate": 1.0,
+      "answer_point_coverage": 0.4118,
+      "strict_accuracy": 0.3333
+    },
+    "normalized": {
+      "retrieval_hit_rate": 1.0,
+      "answer_point_coverage": 0.4118,
+      "strict_accuracy": 0.3333
+    },
+    "fact_check": {
+      "retrieval_hit_rate": 1.0,
+      "answer_point_coverage": 1.0,
+      "strict_accuracy": 1.0
+    }
+  },
+  "details": [
+    {
+      "id": "rq01",
+      "question": "真实观测数据覆盖哪些城市、多少个站点、共多少条记录？",
+      "retrieval_hit": true,
+      "top_docs": [
+        "real_overview",
+        "real_station_海淀",
+        "real_station_垫江"
+      ],
+      "answer_points": [
+        "102123 条",
+        "58 个站点",
+        "北京",
+        "上海",
+        "重庆"
+      ],
+      "matched_exact": [
+        "102123 条",
+        "58 个站点",
+        "北京",
+        "上海",
+        "重庆"
+      ],
+      "strict_exact": true,
+      "matched_normalized": [
+        "102123 条",
+        "58 个站点",
+        "北京",
+        "上海",
+        "重庆"
+      ],
+      "strict_normalized": true,
+      "matched_fact_check": [
+        "102123 条",
+        "58 个站点",
+        "北京",
+        "上海",
+        "重庆"
+      ],
+      "strict_fact_check": true
+    },
+    {
+      "id": "rq02",
+      "question": "真实观测中平均温度、平均气压、平均湿度分别是多少？",
+      "retrieval_hit": true,
+      "top_docs": [
+        "real_overview",
+        "real_season_夏季",
+        "real_season_冬季"
+      ],
+      "answer_points": [
+        "16.587",
+        "987.717",
+        "71.065"
+      ],
+      "matched_exact": [
+        "16.587",
+        "987.717",
+        "71.065"
+      ],
+      "strict_exact": true,
+      "matched_normalized": [
+        "16.587",
+        "987.717",
+        "71.065"
+      ],
+      "strict_normalized": true,
+      "matched_fact_check": [
+        "16.587",
+        "987.717",
+        "71.065"
+      ],
+      "strict_fact_check": true
+    },
+    {
+      "id": "rq_city_北京市",
+      "question": "真实观测中北京市的大雾出现率和降雨出现率分别是多少？",
+      "retrieval_hit": true,
+      "top_docs": [
+        "real_city_北京市",
+        "real_city_上海市",
+        "real_city_重庆市"
+      ],
+      "answer_points": [
+        "大雾出现率 36.19%",
+        "降雨出现率 16.98%"
+      ],
+      "matched_exact": [],
+      "strict_exact": false,
+      "matched_normalized": [],
+      "strict_normalized": false,
+      "matched_fact_check": [
+        "大雾出现率 36.19%",
+        "降雨出现率 16.98%"
+      ],
+      "strict_fact_check": true
+    },
+    {
+      "id": "rq_city_ext_北京市",
+      "question": "北京市观测到的极端最高温度和极端最低温度是多少？",
+      "retrieval_hit": true,
+      "top_docs": [
+        "real_city_北京市",
+        "real_city_重庆市",
+        "real_city_上海市"
+      ],
+      "answer_points": [
+        "33.4",
+        "-19.0"
+      ],
+      "matched_exact": [
+        "33.4",
+        "-19.0"
+      ],
+      "strict_exact": true,
+      "matched_normalized": [
+        "33.4",
+        "-19.0"
+      ],
+      "strict_normalized": true,
+      "matched_fact_check": [
+        "33.4",
+        "-19.0"
+      ],
+      "strict_fact_check": true
+    },
+    {
+      "id": "rq_city_上海市",
+      "question": "真实观测中上海市的大雾出现率和降雨出现率分别是多少？",
+      "retrieval_hit": true,
+      "top_docs": [
+        "real_city_上海市",
+        "real_station_朝阳",
+        "real_city_重庆市"
+      ],
+      "answer_points": [
+        "大雾出现率 61.12%",
+        "降雨出现率 33.51%"
+      ],
+      "matched_exact": [],
+      "strict_exact": false,
+      "matched_normalized": [],
+      "strict_normalized": false,
+      "matched_fact_check": [
+        "大雾出现率 61.12%",
+        "降雨出现率 33.51%"
+      ],
+      "strict_fact_check": true
+    },
+    {
+      "id": "rq_city_ext_上海市",
+      "question": "上海市观测到的极端最高温度和极端最低温度是多少？",
+      "retrieval_hit": true,
+      "top_docs": [
+        "real_overview",
+        "real_city_上海市",
+        "real_city_北京市"
+      ],
+      "answer_points": [
+        "35.4",
+        "-6.7"
+      ],
+      "matched_exact": [
+        "35.4",
+        "-6.7"
+      ],
+      "strict_exact": true,
+      "matched_normalized": [
+        "35.4",
+        "-6.7"
+      ],
+      "strict_normalized": true,
+      "matched_fact_check": [
+        "35.4",
+        "-6.7"
+      ],
+      "strict_fact_check": true
+    },
+    {
+      "id": "rq_city_重庆市",
+      "question": "真实观测中重庆市的大雾出现率和降雨出现率分别是多少？",
+      "retrieval_hit": true,
+      "top_docs": [
+        "real_city_重庆市",
+        "real_station_朝阳",
+        "real_city_上海市"
+      ],
+      "answer_points": [
+        "大雾出现率 73.96%",
+        "降雨出现率 35.85%"
+      ],
+      "matched_exact": [],
+      "strict_exact": false,
+      "matched_normalized": [],
+      "strict_normalized": false,
+      "matched_fact_check": [
+        "大雾出现率 73.96%",
+        "降雨出现率 35.85%"
+      ],
+      "strict_fact_check": true
+    },
+    {
+      "id": "rq_city_ext_重庆市",
+      "question": "重庆市观测到的极端最高温度和极端最低温度是多少？",
+      "retrieval_hit": true,
+      "top_docs": [
+        "real_city_北京市",
+        "real_city_重庆市",
+        "real_city_上海市"
+      ],
+      "answer_points": [
+        "36.5",
+        "-4.2"
+      ],
+      "matched_exact": [
+        "36.5",
+        "-4.2"
+      ],
+      "strict_exact": true,
+      "matched_normalized": [
+        "36.5",
+        "-4.2"
+      ],
+      "strict_normalized": true,
+      "matched_fact_check": [
+        "36.5",
+        "-4.2"
+      ],
+      "strict_fact_check": true
+    },
+    {
+      "id": "rq_season_春季",
+      "question": "真实观测中春季的平均温度和降雨出现率是多少？",
+      "retrieval_hit": true,
+      "top_docs": [
+        "real_season_春季",
+        "real_season_冬季",
+        "real_season_夏季"
+      ],
+      "answer_points": [
+        "平均温度 16.83 摄氏度",
+        "降雨出现率 32.18%"
+      ],
+      "matched_exact": [],
+      "strict_exact": false,
+      "matched_normalized": [],
+      "strict_normalized": false,
+      "matched_fact_check": [
+        "平均温度 16.83 摄氏度",
+        "降雨出现率 32.18%"
+      ],
+      "strict_fact_check": true
+    },
+    {
+      "id": "rq_season_夏季",
+      "question": "真实观测中夏季的平均温度和降雨出现率是多少？",
+      "retrieval_hit": true,
+      "top_docs": [
+        "real_season_夏季",
+        "real_season_冬季",
+        "real_season_春季"
+      ],
+      "answer_points": [
+        "平均温度 26.77 摄氏度",
+        "降雨出现率 33.89%"
+      ],
+      "matched_exact": [],
+      "strict_exact": false,
+      "matched_normalized": [],
+      "strict_normalized": false,
+      "matched_fact_check": [
+        "平均温度 26.77 摄氏度",
+        "降雨出现率 33.89%"
+      ],
+      "strict_fact_check": true
+    },
+    {
+      "id": "rq_season_秋季",
+      "question": "真实观测中秋季的平均温度和降雨出现率是多少？",
+      "retrieval_hit": true,
+      "top_docs": [
+        "real_season_秋季",
+        "real_season_冬季",
+        "real_season_夏季"
+      ],
+      "answer_points": [
+        "平均温度 17.04 摄氏度",
+        "降雨出现率 34.3%"
+      ],
+      "matched_exact": [],
+      "strict_exact": false,
+      "matched_normalized": [],
+      "strict_normalized": false,
+      "matched_fact_check": [
+        "平均温度 17.04 摄氏度",
+        "降雨出现率 34.3%"
+      ],
+      "strict_fact_check": true
+    },
+    {
+      "id": "rq_season_冬季",
+      "question": "真实观测中冬季的平均温度和降雨出现率是多少？",
+      "retrieval_hit": true,
+      "top_docs": [
+        "real_season_冬季",
+        "real_season_夏季",
+        "real_station_朝阳"
+      ],
+      "answer_points": [
+        "平均温度 5.46 摄氏度",
+        "降雨出现率 21.05%"
+      ],
+      "matched_exact": [],
+      "strict_exact": false,
+      "matched_normalized": [],
+      "strict_normalized": false,
+      "matched_fact_check": [
+        "平均温度 5.46 摄氏度",
+        "降雨出现率 21.05%"
+      ],
+      "strict_fact_check": true
+    },
+    {
+      "id": "rq_assoc_rain",
+      "question": "降雨日的平均湿度和平均能见度分别是多少？",
+      "retrieval_hit": true,
+      "top_docs": [
+        "real_assoc_rain",
+        "real_assoc_fog",
+        "real_assoc_thunder"
+      ],
+      "answer_points": [
+        "平均湿度 83.13%",
+        "平均能见度 3726.42 米"
+      ],
+      "matched_exact": [],
+      "strict_exact": false,
+      "matched_normalized": [],
+      "strict_normalized": false,
+      "matched_fact_check": [
+        "平均湿度 83.13%",
+        "平均能见度 3726.42 米"
+      ],
+      "strict_fact_check": true
+    },
+    {
+      "id": "rq_assoc_fog",
+      "question": "大雾日的平均湿度和平均能见度分别是多少？",
+      "retrieval_hit": true,
+      "top_docs": [
+        "real_assoc_fog",
+        "real_assoc_thunder",
+        "real_assoc_haze"
+      ],
+      "answer_points": [
+        "平均湿度 78.84%",
+        "平均能见度 2800.72 米"
+      ],
+      "matched_exact": [],
+      "strict_exact": false,
+      "matched_normalized": [],
+      "strict_normalized": false,
+      "matched_fact_check": [
+        "平均湿度 78.84%",
+        "平均能见度 2800.72 米"
+      ],
+      "strict_fact_check": true
+    },
+    {
+      "id": "rq_assoc_haze",
+      "question": "霾日的平均湿度和平均能见度分别是多少？",
+      "retrieval_hit": true,
+      "top_docs": [
+        "real_assoc_haze",
+        "real_assoc_fog",
+        "real_assoc_thunder"
+      ],
+      "answer_points": [
+        "平均湿度 59.17%",
+        "平均能见度 3859.4 米"
+      ],
+      "matched_exact": [],
+      "strict_exact": false,
+      "matched_normalized": [],
+      "strict_normalized": false,
+      "matched_fact_check": [
+        "平均湿度 59.17%",
+        "平均能见度 3859.4 米"
+      ],
+      "strict_fact_check": true
+    }
+  ]
+}

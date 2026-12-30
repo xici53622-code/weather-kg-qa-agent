@@ -1,0 +1,1666 @@
+{
+  "question_count": 50,
+  "mode": "llm",
+  "model": "deepseek-chat",
+  "scoring": {
+    "exact": "严格子串匹配",
+    "normalized": "去除 Markdown/千分位/空白后匹配",
+    "fact_check": "同句数值+关键词事实核对（容忍措辞与排版差异）"
+  },
+  "metrics": {
+    "exact": {
+      "retrieval_hit_rate": 0.88,
+      "answer_point_coverage": 0.9539,
+      "strict_accuracy": 0.88
+    },
+    "normalized": {
+      "retrieval_hit_rate": 0.88,
+      "answer_point_coverage": 0.9539,
+      "strict_accuracy": 0.88
+    },
+    "fact_check": {
+      "retrieval_hit_rate": 0.88,
+      "answer_point_coverage": 0.9539,
+      "strict_accuracy": 0.88
+    }
+  },
+  "details": [
+    {
+      "id": "Q01",
+      "question": "降水是怎样形成的？",
+      "retrieval_hit": true,
+      "top_docs": [
+        "D10",
+        "D18",
+        "D01"
+      ],
+      "answer_points": [
+        "抬升运动",
+        "水汽凝结",
+        "凝结核"
+      ],
+      "matched_exact": [
+        "抬升运动",
+        "水汽凝结",
+        "凝结核"
+      ],
+      "strict_exact": true,
+      "matched_normalized": [
+        "抬升运动",
+        "水汽凝结",
+        "凝结核"
+      ],
+      "strict_normalized": true,
+      "matched_fact_check": [
+        "抬升运动",
+        "水汽凝结",
+        "凝结核"
+      ],
+      "strict_fact_check": true
+    },
+    {
+      "id": "Q02",
+      "question": "为什么气块上升会导致水汽凝结？",
+      "retrieval_hit": true,
+      "top_docs": [
+        "D01",
+        "D11",
+        "D28"
+      ],
+      "answer_points": [
+        "绝热冷却",
+        "露点温度",
+        "水汽凝结"
+      ],
+      "matched_exact": [
+        "绝热冷却",
+        "露点温度",
+        "水汽凝结"
+      ],
+      "strict_exact": true,
+      "matched_normalized": [
+        "绝热冷却",
+        "露点温度",
+        "水汽凝结"
+      ],
+      "strict_normalized": true,
+      "matched_fact_check": [
+        "绝热冷却",
+        "露点温度",
+        "水汽凝结"
+      ],
+      "strict_fact_check": true
+    },
+    {
+      "id": "Q03",
+      "question": "冷锋过境会带来哪些天气变化？",
+      "retrieval_hit": true,
+      "top_docs": [
+        "D02",
+        "D14",
+        "D30"
+      ],
+      "answer_points": [
+        "冷空气",
+        "大风",
+        "降雨",
+        "气压"
+      ],
+      "matched_exact": [
+        "冷空气",
+        "大风",
+        "降雨",
+        "气压"
+      ],
+      "strict_exact": true,
+      "matched_normalized": [
+        "冷空气",
+        "大风",
+        "降雨",
+        "气压"
+      ],
+      "strict_normalized": true,
+      "matched_fact_check": [
+        "冷空气",
+        "大风",
+        "降雨",
+        "气压"
+      ],
+      "strict_fact_check": true
+    },
+    {
+      "id": "Q04",
+      "question": "冷锋为什么容易引发大风和降雨？",
+      "retrieval_hit": true,
+      "top_docs": [
+        "D30",
+        "D02",
+        "D34"
+      ],
+      "answer_points": [
+        "抬升运动",
+        "暖湿气流",
+        "大风"
+      ],
+      "matched_exact": [
+        "抬升运动",
+        "暖湿气流",
+        "大风"
+      ],
+      "strict_exact": true,
+      "matched_normalized": [
+        "抬升运动",
+        "暖湿气流",
+        "大风"
+      ],
+      "strict_normalized": true,
+      "matched_fact_check": [
+        "抬升运动",
+        "暖湿气流",
+        "大风"
+      ],
+      "strict_fact_check": true
+    },
+    {
+      "id": "Q05",
+      "question": "暖锋降水和冷锋降水有什么不同？",
+      "retrieval_hit": true,
+      "top_docs": [
+        "D30",
+        "D03",
+        "D02"
+      ],
+      "answer_points": [
+        "连续性",
+        "缓慢爬升",
+        "短时强降雨"
+      ],
+      "matched_exact": [
+        "连续性",
+        "缓慢爬升",
+        "短时强降雨"
+      ],
+      "strict_exact": true,
+      "matched_normalized": [
+        "连续性",
+        "缓慢爬升",
+        "短时强降雨"
+      ],
+      "strict_normalized": true,
+      "matched_fact_check": [
+        "连续性",
+        "缓慢爬升",
+        "短时强降雨"
+      ],
+      "strict_fact_check": true
+    },
+    {
+      "id": "Q06",
+      "question": "暖锋过境时气压和云量如何变化？",
+      "retrieval_hit": false,
+      "top_docs": [
+        "D02",
+        "D14",
+        "D13"
+      ],
+      "answer_points": [
+        "云量",
+        "湿度",
+        "气压"
+      ],
+      "matched_exact": [
+        "云量",
+        "气压"
+      ],
+      "strict_exact": false,
+      "matched_normalized": [
+        "云量",
+        "气压"
+      ],
+      "strict_normalized": false,
+      "matched_fact_check": [
+        "云量",
+        "气压"
+      ],
+      "strict_fact_check": false
+    },
+    {
+      "id": "Q07",
+      "question": "准静止锋为什么会造成持续暴雨？",
+      "retrieval_hit": true,
+      "top_docs": [
+        "D04",
+        "D28",
+        "D33"
+      ],
+      "answer_points": [
+        "冷暖空气",
+        "暖湿气流",
+        "暴雨"
+      ],
+      "matched_exact": [
+        "冷暖空气",
+        "暖湿气流",
+        "暴雨"
+      ],
+      "strict_exact": true,
+      "matched_normalized": [
+        "冷暖空气",
+        "暖湿气流",
+        "暴雨"
+      ],
+      "strict_normalized": true,
+      "matched_fact_check": [
+        "冷暖空气",
+        "暖湿气流",
+        "暴雨"
+      ],
+      "strict_fact_check": true
+    },
+    {
+      "id": "Q08",
+      "question": "准静止锋可能引发哪些次生灾害？",
+      "retrieval_hit": false,
+      "top_docs": [
+        "D33",
+        "D28",
+        "D17"
+      ],
+      "answer_points": [
+        "城市内涝",
+        "山洪"
+      ],
+      "matched_exact": [
+        "城市内涝",
+        "山洪"
+      ],
+      "strict_exact": true,
+      "matched_normalized": [
+        "城市内涝",
+        "山洪"
+      ],
+      "strict_normalized": true,
+      "matched_fact_check": [
+        "城市内涝",
+        "山洪"
+      ],
+      "strict_fact_check": true
+    },
+    {
+      "id": "Q09",
+      "question": "台风一般生成在哪里？",
+      "retrieval_hit": true,
+      "top_docs": [
+        "D05",
+        "D06",
+        "D26"
+      ],
+      "answer_points": [
+        "热带洋面",
+        "低压系统"
+      ],
+      "matched_exact": [
+        "热带洋面",
+        "低压系统"
+      ],
+      "strict_exact": true,
+      "matched_normalized": [
+        "热带洋面",
+        "低压系统"
+      ],
+      "strict_normalized": true,
+      "matched_fact_check": [
+        "热带洋面",
+        "低压系统"
+      ],
+      "strict_fact_check": true
+    },
+    {
+      "id": "Q10",
+      "question": "台风为什么会维持很强强度？",
+      "retrieval_hit": true,
+      "top_docs": [
+        "D05",
+        "D13",
+        "D06"
+      ],
+      "answer_points": [
+        "水汽凝结",
+        "潜热",
+        "低压系统"
+      ],
+      "matched_exact": [
+        "水汽凝结",
+        "潜热",
+        "低压系统"
+      ],
+      "strict_exact": true,
+      "matched_normalized": [
+        "水汽凝结",
+        "潜热",
+        "低压系统"
+      ],
+      "strict_normalized": true,
+      "matched_fact_check": [
+        "水汽凝结",
+        "潜热",
+        "低压系统"
+      ],
+      "strict_fact_check": true
+    },
+    {
+      "id": "Q11",
+      "question": "台风会带来哪些天气和灾害影响？",
+      "retrieval_hit": true,
+      "top_docs": [
+        "D06",
+        "D05",
+        "D34"
+      ],
+      "answer_points": [
+        "大风",
+        "暴雨",
+        "电力中断"
+      ],
+      "matched_exact": [
+        "大风",
+        "暴雨",
+        "电力中断"
+      ],
+      "strict_exact": true,
+      "matched_normalized": [
+        "大风",
+        "暴雨",
+        "电力中断"
+      ],
+      "strict_normalized": true,
+      "matched_fact_check": [
+        "大风",
+        "暴雨",
+        "电力中断"
+      ],
+      "strict_fact_check": true
+    },
+    {
+      "id": "Q12",
+      "question": "如何监测台风路径并发布预警？",
+      "retrieval_hit": true,
+      "top_docs": [
+        "D06",
+        "D26",
+        "D27"
+      ],
+      "answer_points": [
+        "气象卫星",
+        "数值预报",
+        "台风预警"
+      ],
+      "matched_exact": [
+        "气象卫星",
+        "数值预报",
+        "台风预警"
+      ],
+      "strict_exact": true,
+      "matched_normalized": [
+        "气象卫星",
+        "数值预报",
+        "台风预警"
+      ],
+      "strict_normalized": true,
+      "matched_fact_check": [
+        "气象卫星",
+        "数值预报",
+        "台风预警"
+      ],
+      "strict_fact_check": true
+    },
+    {
+      "id": "Q13",
+      "question": "清晨大雾是怎么形成的？",
+      "retrieval_hit": true,
+      "top_docs": [
+        "D07",
+        "D29",
+        "D32"
+      ],
+      "answer_points": [
+        "辐射冷却",
+        "露点温度",
+        "水汽凝结"
+      ],
+      "matched_exact": [
+        "辐射冷却",
+        "露点温度",
+        "水汽凝结"
+      ],
+      "strict_exact": true,
+      "matched_normalized": [
+        "辐射冷却",
+        "露点温度",
+        "水汽凝结"
+      ],
+      "strict_normalized": true,
+      "matched_fact_check": [
+        "辐射冷却",
+        "露点温度",
+        "水汽凝结"
+      ],
+      "strict_fact_check": true
+    },
+    {
+      "id": "Q14",
+      "question": "日出后大雾为什么会消散？",
+      "retrieval_hit": true,
+      "top_docs": [
+        "D29",
+        "D07",
+        "D21"
+      ],
+      "answer_points": [
+        "太阳辐射",
+        "温度"
+      ],
+      "matched_exact": [
+        "太阳辐射",
+        "温度"
+      ],
+      "strict_exact": true,
+      "matched_normalized": [
+        "太阳辐射",
+        "温度"
+      ],
+      "strict_normalized": true,
+      "matched_fact_check": [
+        "太阳辐射",
+        "温度"
+      ],
+      "strict_fact_check": true
+    },
+    {
+      "id": "Q15",
+      "question": "大雾为什么会导致航班延误？",
+      "retrieval_hit": true,
+      "top_docs": [
+        "D20",
+        "D09",
+        "D33"
+      ],
+      "answer_points": [
+        "能见度",
+        "航班延误",
+        "大雾预警"
+      ],
+      "matched_exact": [
+        "能见度",
+        "航班延误",
+        "大雾预警"
+      ],
+      "strict_exact": true,
+      "matched_normalized": [
+        "能见度",
+        "航班延误",
+        "大雾预警"
+      ],
+      "strict_normalized": true,
+      "matched_fact_check": [
+        "能见度",
+        "航班延误",
+        "大雾预警"
+      ],
+      "strict_fact_check": true
+    },
+    {
+      "id": "Q16",
+      "question": "霜冻对农作物有什么危害？",
+      "retrieval_hit": true,
+      "top_docs": [
+        "D08",
+        "D10",
+        "D32"
+      ],
+      "answer_points": [
+        "辐射冷却",
+        "农作物冻害",
+        "温度"
+      ],
+      "matched_exact": [
+        "辐射冷却",
+        "农作物冻害",
+        "温度"
+      ],
+      "strict_exact": true,
+      "matched_normalized": [
+        "辐射冷却",
+        "农作物冻害",
+        "温度"
+      ],
+      "strict_normalized": true,
+      "matched_fact_check": [
+        "辐射冷却",
+        "农作物冻害",
+        "温度"
+      ],
+      "strict_fact_check": true
+    },
+    {
+      "id": "Q17",
+      "question": "霜冻通常发生在什么季节和时段？",
+      "retrieval_hit": true,
+      "top_docs": [
+        "D31",
+        "D21",
+        "D32"
+      ],
+      "answer_points": [
+        "冬季",
+        "夜间",
+        "辐射冷却"
+      ],
+      "matched_exact": [
+        "冬季",
+        "夜间",
+        "辐射冷却"
+      ],
+      "strict_exact": true,
+      "matched_normalized": [
+        "冬季",
+        "夜间",
+        "辐射冷却"
+      ],
+      "strict_normalized": true,
+      "matched_fact_check": [
+        "冬季",
+        "夜间",
+        "辐射冷却"
+      ],
+      "strict_fact_check": true
+    },
+    {
+      "id": "Q18",
+      "question": "夏季午后为什么容易出现雷暴？",
+      "retrieval_hit": true,
+      "top_docs": [
+        "D31",
+        "D09",
+        "real_season_夏季"
+      ],
+      "answer_points": [
+        "太阳辐射",
+        "对流",
+        "雷暴"
+      ],
+      "matched_exact": [
+        "太阳辐射",
+        "对流",
+        "雷暴"
+      ],
+      "strict_exact": true,
+      "matched_normalized": [
+        "太阳辐射",
+        "对流",
+        "雷暴"
+      ],
+      "strict_normalized": true,
+      "matched_fact_check": [
+        "太阳辐射",
+        "对流",
+        "雷暴"
+      ],
+      "strict_fact_check": true
+    },
+    {
+      "id": "Q19",
+      "question": "雷暴通常伴随哪些天气现象？",
+      "retrieval_hit": false,
+      "top_docs": [
+        "D23",
+        "D12",
+        "D13"
+      ],
+      "answer_points": [
+        "大风",
+        "暴雨",
+        "冰雹"
+      ],
+      "matched_exact": [
+        "大风",
+        "暴雨",
+        "冰雹"
+      ],
+      "strict_exact": true,
+      "matched_normalized": [
+        "大风",
+        "暴雨",
+        "冰雹"
+      ],
+      "strict_normalized": true,
+      "matched_fact_check": [
+        "大风",
+        "暴雨",
+        "冰雹"
+      ],
+      "strict_fact_check": true
+    },
+    {
+      "id": "Q20",
+      "question": "雷暴会触发什么预警？",
+      "retrieval_hit": true,
+      "top_docs": [
+        "D09",
+        "D31",
+        "D20"
+      ],
+      "answer_points": [
+        "雷电预警",
+        "航班延误",
+        "电力中断"
+      ],
+      "matched_exact": [
+        "雷电预警",
+        "航班延误",
+        "电力中断"
+      ],
+      "strict_exact": true,
+      "matched_normalized": [
+        "雷电预警",
+        "航班延误",
+        "电力中断"
+      ],
+      "strict_normalized": true,
+      "matched_fact_check": [
+        "雷电预警",
+        "航班延误",
+        "电力中断"
+      ],
+      "strict_fact_check": true
+    },
+    {
+      "id": "Q21",
+      "question": "冰雹是在什么云中形成的？",
+      "retrieval_hit": true,
+      "top_docs": [
+        "D10",
+        "D31",
+        "D09"
+      ],
+      "answer_points": [
+        "强对流",
+        "上升气流",
+        "固态降水"
+      ],
+      "matched_exact": [
+        "强对流",
+        "上升气流",
+        "固态降水"
+      ],
+      "strict_exact": true,
+      "matched_normalized": [
+        "强对流",
+        "上升气流",
+        "固态降水"
+      ],
+      "strict_normalized": true,
+      "matched_fact_check": [
+        "强对流",
+        "上升气流",
+        "固态降水"
+      ],
+      "strict_fact_check": true
+    },
+    {
+      "id": "Q22",
+      "question": "冰雹可能造成哪些损失？",
+      "retrieval_hit": true,
+      "top_docs": [
+        "D10",
+        "D09",
+        "D33"
+      ],
+      "answer_points": [
+        "农作物冻害",
+        "雷暴",
+        "大风"
+      ],
+      "matched_exact": [
+        "农作物冻害",
+        "雷暴",
+        "大风"
+      ],
+      "strict_exact": true,
+      "matched_normalized": [
+        "农作物冻害",
+        "雷暴",
+        "大风"
+      ],
+      "strict_normalized": true,
+      "matched_fact_check": [
+        "农作物冻害",
+        "雷暴",
+        "大风"
+      ],
+      "strict_fact_check": true
+    },
+    {
+      "id": "Q23",
+      "question": "山区迎风坡降水为什么更多？",
+      "retrieval_hit": true,
+      "top_docs": [
+        "D17",
+        "D11",
+        "D33"
+      ],
+      "answer_points": [
+        "地形抬升",
+        "绝热冷却",
+        "水汽凝结"
+      ],
+      "matched_exact": [
+        "地形抬升",
+        "绝热冷却",
+        "水汽凝结"
+      ],
+      "strict_exact": true,
+      "matched_normalized": [
+        "地形抬升",
+        "绝热冷却",
+        "水汽凝结"
+      ],
+      "strict_normalized": true,
+      "matched_fact_check": [
+        "地形抬升",
+        "绝热冷却",
+        "水汽凝结"
+      ],
+      "strict_fact_check": true
+    },
+    {
+      "id": "Q24",
+      "question": "山区强降雨还需要防范什么灾害？",
+      "retrieval_hit": false,
+      "top_docs": [
+        "D33",
+        "D17",
+        "D04"
+      ],
+      "answer_points": [
+        "山洪",
+        "降水"
+      ],
+      "matched_exact": [
+        "山洪",
+        "降水"
+      ],
+      "strict_exact": true,
+      "matched_normalized": [
+        "山洪",
+        "降水"
+      ],
+      "strict_normalized": true,
+      "matched_fact_check": [
+        "山洪",
+        "降水"
+      ],
+      "strict_fact_check": true
+    },
+    {
+      "id": "Q25",
+      "question": "高压系统控制下通常是什么天气？",
+      "retrieval_hit": true,
+      "top_docs": [
+        "D12",
+        "D23",
+        "D13"
+      ],
+      "answer_points": [
+        "下沉",
+        "抑制对流",
+        "晴"
+      ],
+      "matched_exact": [
+        "下沉",
+        "抑制对流",
+        "晴"
+      ],
+      "strict_exact": true,
+      "matched_normalized": [
+        "下沉",
+        "抑制对流",
+        "晴"
+      ],
+      "strict_normalized": true,
+      "matched_fact_check": [
+        "下沉",
+        "抑制对流",
+        "晴"
+      ],
+      "strict_fact_check": true
+    },
+    {
+      "id": "Q26",
+      "question": "高压系统为什么会抑制对流？",
+      "retrieval_hit": true,
+      "top_docs": [
+        "D12",
+        "D23",
+        "D13"
+      ],
+      "answer_points": [
+        "气压",
+        "辐散下沉",
+        "云量"
+      ],
+      "matched_exact": [
+        "气压",
+        "辐散下沉",
+        "云量"
+      ],
+      "strict_exact": true,
+      "matched_normalized": [
+        "气压",
+        "辐散下沉",
+        "云量"
+      ],
+      "strict_normalized": true,
+      "matched_fact_check": [
+        "气压",
+        "辐散下沉",
+        "云量"
+      ],
+      "strict_fact_check": true
+    },
+    {
+      "id": "Q27",
+      "question": "低压系统为什么容易带来阴雨天气？",
+      "retrieval_hit": true,
+      "top_docs": [
+        "D02",
+        "D30",
+        "D13"
+      ],
+      "answer_points": [
+        "辐合上升",
+        "抬升运动",
+        "云量",
+        "降水"
+      ],
+      "matched_exact": [
+        "辐合上升",
+        "抬升运动",
+        "云量",
+        "降水"
+      ],
+      "strict_exact": true,
+      "matched_normalized": [
+        "辐合上升",
+        "抬升运动",
+        "云量",
+        "降水"
+      ],
+      "strict_normalized": true,
+      "matched_fact_check": [
+        "辐合上升",
+        "抬升运动",
+        "云量",
+        "降水"
+      ],
+      "strict_fact_check": true
+    },
+    {
+      "id": "Q28",
+      "question": "气压持续下降预示什么天气？",
+      "retrieval_hit": true,
+      "top_docs": [
+        "D14",
+        "D13",
+        "D12"
+      ],
+      "answer_points": [
+        "低压系统",
+        "天气转坏"
+      ],
+      "matched_exact": [
+        "低压系统",
+        "天气转坏"
+      ],
+      "strict_exact": true,
+      "matched_normalized": [
+        "低压系统",
+        "天气转坏"
+      ],
+      "strict_normalized": true,
+      "matched_fact_check": [
+        "低压系统",
+        "天气转坏"
+      ],
+      "strict_fact_check": true
+    },
+    {
+      "id": "Q29",
+      "question": "气压快速上升通常说明什么？",
+      "retrieval_hit": true,
+      "top_docs": [
+        "D13",
+        "D14",
+        "D12"
+      ],
+      "answer_points": [
+        "冷空气",
+        "高压系统",
+        "转晴"
+      ],
+      "matched_exact": [
+        "冷空气",
+        "高压系统",
+        "转晴"
+      ],
+      "strict_exact": true,
+      "matched_normalized": [
+        "冷空气",
+        "高压系统",
+        "转晴"
+      ],
+      "strict_normalized": true,
+      "matched_fact_check": [
+        "冷空气",
+        "高压系统",
+        "转晴"
+      ],
+      "strict_fact_check": true
+    },
+    {
+      "id": "Q30",
+      "question": "露点温度和湿度是什么关系？",
+      "retrieval_hit": true,
+      "top_docs": [
+        "D15",
+        "D22",
+        "D36"
+      ],
+      "answer_points": [
+        "露点温度",
+        "湿度",
+        "饱和"
+      ],
+      "matched_exact": [
+        "露点温度",
+        "湿度",
+        "饱和"
+      ],
+      "strict_exact": true,
+      "matched_normalized": [
+        "露点温度",
+        "湿度",
+        "饱和"
+      ],
+      "strict_normalized": true,
+      "matched_fact_check": [
+        "露点温度",
+        "湿度",
+        "饱和"
+      ],
+      "strict_fact_check": true
+    },
+    {
+      "id": "Q31",
+      "question": "露点温度接近气温时容易发生什么？",
+      "retrieval_hit": true,
+      "top_docs": [
+        "D15",
+        "D28",
+        "D01"
+      ],
+      "answer_points": [
+        "水汽凝结",
+        "云",
+        "雾"
+      ],
+      "matched_exact": [
+        "水汽凝结",
+        "云",
+        "雾"
+      ],
+      "strict_exact": true,
+      "matched_normalized": [
+        "水汽凝结",
+        "云",
+        "雾"
+      ],
+      "strict_normalized": true,
+      "matched_fact_check": [
+        "水汽凝结",
+        "云",
+        "雾"
+      ],
+      "strict_fact_check": true
+    },
+    {
+      "id": "Q32",
+      "question": "大风预警与哪些天气系统有关？",
+      "retrieval_hit": false,
+      "top_docs": [
+        "D14",
+        "D13",
+        "D23"
+      ],
+      "answer_points": [
+        "冷锋",
+        "低压系统",
+        "台风",
+        "大风预警"
+      ],
+      "matched_exact": [
+        "低压系统",
+        "大风预警"
+      ],
+      "strict_exact": false,
+      "matched_normalized": [
+        "低压系统",
+        "大风预警"
+      ],
+      "strict_normalized": false,
+      "matched_fact_check": [
+        "低压系统",
+        "大风预警"
+      ],
+      "strict_fact_check": false
+    },
+    {
+      "id": "Q33",
+      "question": "大风会带来哪些风险？",
+      "retrieval_hit": true,
+      "top_docs": [
+        "D34",
+        "D16",
+        "D02"
+      ],
+      "answer_points": [
+        "航班延误",
+        "电力中断",
+        "沙尘暴"
+      ],
+      "matched_exact": [
+        "航班延误",
+        "电力中断",
+        "沙尘暴"
+      ],
+      "strict_exact": true,
+      "matched_normalized": [
+        "航班延误",
+        "电力中断",
+        "沙尘暴"
+      ],
+      "strict_normalized": true,
+      "matched_fact_check": [
+        "航班延误",
+        "电力中断",
+        "沙尘暴"
+      ],
+      "strict_fact_check": true
+    },
+    {
+      "id": "Q34",
+      "question": "暴雨预警一般在什么情况下发布？",
+      "retrieval_hit": true,
+      "top_docs": [
+        "D33",
+        "D17",
+        "D34"
+      ],
+      "answer_points": [
+        "降水量",
+        "暴雨",
+        "城市内涝"
+      ],
+      "matched_exact": [
+        "降水量",
+        "暴雨",
+        "城市内涝"
+      ],
+      "strict_exact": true,
+      "matched_normalized": [
+        "降水量",
+        "暴雨",
+        "城市内涝"
+      ],
+      "strict_normalized": true,
+      "matched_fact_check": [
+        "降水量",
+        "暴雨",
+        "城市内涝"
+      ],
+      "strict_fact_check": true
+    },
+    {
+      "id": "Q35",
+      "question": "暴雨为什么会导致城市内涝和山洪？",
+      "retrieval_hit": true,
+      "top_docs": [
+        "D17",
+        "D33",
+        "D28"
+      ],
+      "answer_points": [
+        "排水能力",
+        "城市内涝",
+        "山洪"
+      ],
+      "matched_exact": [
+        "排水能力",
+        "城市内涝",
+        "山洪"
+      ],
+      "strict_exact": true,
+      "matched_normalized": [
+        "排水能力",
+        "城市内涝",
+        "山洪"
+      ],
+      "strict_normalized": true,
+      "matched_fact_check": [
+        "排水能力",
+        "城市内涝",
+        "山洪"
+      ],
+      "strict_fact_check": true
+    },
+    {
+      "id": "Q36",
+      "question": "降雪需要什么温度条件？",
+      "retrieval_hit": true,
+      "top_docs": [
+        "D18",
+        "D35",
+        "D32"
+      ],
+      "answer_points": [
+        "冷空气",
+        "温度",
+        "固态降水"
+      ],
+      "matched_exact": [
+        "冷空气",
+        "温度",
+        "固态降水"
+      ],
+      "strict_exact": true,
+      "matched_normalized": [
+        "冷空气",
+        "温度",
+        "固态降水"
+      ],
+      "strict_normalized": true,
+      "matched_fact_check": [
+        "冷空气",
+        "温度",
+        "固态降水"
+      ],
+      "strict_fact_check": true
+    },
+    {
+      "id": "Q37",
+      "question": "沙尘暴是如何形成的？",
+      "retrieval_hit": true,
+      "top_docs": [
+        "D19",
+        "D10",
+        "D20"
+      ],
+      "answer_points": [
+        "大风",
+        "沙尘",
+        "能见度"
+      ],
+      "matched_exact": [
+        "大风",
+        "沙尘",
+        "能见度"
+      ],
+      "strict_exact": true,
+      "matched_normalized": [
+        "大风",
+        "沙尘",
+        "能见度"
+      ],
+      "strict_normalized": true,
+      "matched_fact_check": [
+        "大风",
+        "沙尘",
+        "能见度"
+      ],
+      "strict_fact_check": true
+    },
+    {
+      "id": "Q38",
+      "question": "哪些天气现象会降低能见度？",
+      "retrieval_hit": false,
+      "top_docs": [
+        "D19",
+        "real_label_dist",
+        "real_assoc_fog"
+      ],
+      "answer_points": [
+        "大雾",
+        "沙尘暴",
+        "暴雨"
+      ],
+      "matched_exact": [
+        "大雾",
+        "沙尘暴"
+      ],
+      "strict_exact": false,
+      "matched_normalized": [
+        "大雾",
+        "沙尘暴"
+      ],
+      "strict_normalized": false,
+      "matched_fact_check": [
+        "大雾",
+        "沙尘暴"
+      ],
+      "strict_fact_check": false
+    },
+    {
+      "id": "Q39",
+      "question": "一天中气温最高和最低一般出现在什么时候？",
+      "retrieval_hit": true,
+      "top_docs": [
+        "D21",
+        "real_city_重庆市",
+        "real_city_北京市"
+      ],
+      "answer_points": [
+        "午后",
+        "清晨",
+        "太阳辐射"
+      ],
+      "matched_exact": [
+        "午后",
+        "清晨",
+        "太阳辐射"
+      ],
+      "strict_exact": true,
+      "matched_normalized": [
+        "午后",
+        "清晨",
+        "太阳辐射"
+      ],
+      "strict_normalized": true,
+      "matched_fact_check": [
+        "午后",
+        "清晨",
+        "太阳辐射"
+      ],
+      "strict_fact_check": true
+    },
+    {
+      "id": "Q40",
+      "question": "蒸发量受哪些因素影响？",
+      "retrieval_hit": true,
+      "top_docs": [
+        "D22",
+        "D19",
+        "D20"
+      ],
+      "answer_points": [
+        "温度",
+        "太阳辐射",
+        "风速",
+        "湿度"
+      ],
+      "matched_exact": [
+        "温度",
+        "太阳辐射",
+        "风速",
+        "湿度"
+      ],
+      "strict_exact": true,
+      "matched_normalized": [
+        "温度",
+        "太阳辐射",
+        "风速",
+        "湿度"
+      ],
+      "strict_normalized": true,
+      "matched_fact_check": [
+        "温度",
+        "太阳辐射",
+        "风速",
+        "湿度"
+      ],
+      "strict_fact_check": true
+    },
+    {
+      "id": "Q41",
+      "question": "云量与哪些天气系统相关？",
+      "retrieval_hit": true,
+      "top_docs": [
+        "D23",
+        "D12",
+        "D14"
+      ],
+      "answer_points": [
+        "低压系统",
+        "高压系统",
+        "抬升运动"
+      ],
+      "matched_exact": [
+        "低压系统",
+        "高压系统"
+      ],
+      "strict_exact": false,
+      "matched_normalized": [
+        "低压系统",
+        "高压系统"
+      ],
+      "strict_normalized": false,
+      "matched_fact_check": [
+        "低压系统",
+        "高压系统"
+      ],
+      "strict_fact_check": false
+    },
+    {
+      "id": "Q42",
+      "question": "地面气象站通常观测哪些要素？",
+      "retrieval_hit": true,
+      "top_docs": [
+        "D24",
+        "real_season_春季",
+        "real_season_秋季"
+      ],
+      "answer_points": [
+        "温度",
+        "气压",
+        "湿度",
+        "风速"
+      ],
+      "matched_exact": [
+        "温度",
+        "气压",
+        "湿度",
+        "风速"
+      ],
+      "strict_exact": true,
+      "matched_normalized": [
+        "温度",
+        "气压",
+        "湿度",
+        "风速"
+      ],
+      "strict_normalized": true,
+      "matched_fact_check": [
+        "温度",
+        "气压",
+        "湿度",
+        "风速"
+      ],
+      "strict_fact_check": true
+    },
+    {
+      "id": "Q43",
+      "question": "天气雷达主要监测什么？",
+      "retrieval_hit": true,
+      "top_docs": [
+        "D26",
+        "D25",
+        "D06"
+      ],
+      "answer_points": [
+        "降水",
+        "雷暴",
+        "回波"
+      ],
+      "matched_exact": [
+        "降水",
+        "雷暴",
+        "回波"
+      ],
+      "strict_exact": true,
+      "matched_normalized": [
+        "降水",
+        "雷暴",
+        "回波"
+      ],
+      "strict_normalized": true,
+      "matched_fact_check": [
+        "降水",
+        "雷暴",
+        "回波"
+      ],
+      "strict_fact_check": true
+    },
+    {
+      "id": "Q44",
+      "question": "气象卫星主要监测什么？",
+      "retrieval_hit": true,
+      "top_docs": [
+        "D26",
+        "D06",
+        "D25"
+      ],
+      "answer_points": [
+        "云系",
+        "台风",
+        "遥感"
+      ],
+      "matched_exact": [
+        "云系",
+        "台风",
+        "遥感"
+      ],
+      "strict_exact": true,
+      "matched_normalized": [
+        "云系",
+        "台风",
+        "遥感"
+      ],
+      "strict_normalized": true,
+      "matched_fact_check": [
+        "云系",
+        "台风",
+        "遥感"
+      ],
+      "strict_fact_check": true
+    },
+    {
+      "id": "Q45",
+      "question": "数值预报依赖哪些观测资料？",
+      "retrieval_hit": true,
+      "top_docs": [
+        "D27",
+        "D26",
+        "D06"
+      ],
+      "answer_points": [
+        "地面气象站",
+        "天气雷达",
+        "气象卫星"
+      ],
+      "matched_exact": [
+        "地面气象站",
+        "天气雷达",
+        "气象卫星"
+      ],
+      "strict_exact": true,
+      "matched_normalized": [
+        "地面气象站",
+        "天气雷达",
+        "气象卫星"
+      ],
+      "strict_normalized": true,
+      "matched_fact_check": [
+        "地面气象站",
+        "天气雷达",
+        "气象卫星"
+      ],
+      "strict_fact_check": true
+    },
+    {
+      "id": "Q46",
+      "question": "暖湿气流与暴雨有什么关系？",
+      "retrieval_hit": true,
+      "top_docs": [
+        "D28",
+        "D04",
+        "D36"
+      ],
+      "answer_points": [
+        "水汽",
+        "抬升",
+        "暴雨"
+      ],
+      "matched_exact": [
+        "水汽",
+        "抬升",
+        "暴雨"
+      ],
+      "strict_exact": true,
+      "matched_normalized": [
+        "水汽",
+        "抬升",
+        "暴雨"
+      ],
+      "strict_normalized": true,
+      "matched_fact_check": [
+        "水汽",
+        "抬升",
+        "暴雨"
+      ],
+      "strict_fact_check": true
+    },
+    {
+      "id": "Q47",
+      "question": "夜间晴空为什么更容易起雾？",
+      "retrieval_hit": true,
+      "top_docs": [
+        "D29",
+        "D21",
+        "D07"
+      ],
+      "answer_points": [
+        "辐射冷却",
+        "露点",
+        "大雾"
+      ],
+      "matched_exact": [
+        "辐射冷却",
+        "露点"
+      ],
+      "strict_exact": false,
+      "matched_normalized": [
+        "辐射冷却",
+        "露点"
+      ],
+      "strict_normalized": false,
+      "matched_fact_check": [
+        "辐射冷却",
+        "露点"
+      ],
+      "strict_fact_check": false
+    },
+    {
+      "id": "Q48",
+      "question": "冷锋和暖锋在移动方向与坡度上有什么区别？",
+      "retrieval_hit": true,
+      "top_docs": [
+        "D30",
+        "D03",
+        "D02"
+      ],
+      "answer_points": [
+        "冷空气主动",
+        "坡度陡",
+        "缓慢爬升"
+      ],
+      "matched_exact": [
+        "冷空气主动",
+        "坡度陡",
+        "缓慢爬升"
+      ],
+      "strict_exact": true,
+      "matched_normalized": [
+        "冷空气主动",
+        "坡度陡",
+        "缓慢爬升"
+      ],
+      "strict_normalized": true,
+      "matched_fact_check": [
+        "冷空气主动",
+        "坡度陡",
+        "缓慢爬升"
+      ],
+      "strict_fact_check": true
+    },
+    {
+      "id": "Q49",
+      "question": "降雨、降雪和冰雹的形态由什么决定？",
+      "retrieval_hit": true,
+      "top_docs": [
+        "D10",
+        "D35",
+        "D09"
+      ],
+      "answer_points": [
+        "温度廓线",
+        "降雨",
+        "降雪",
+        "冰雹"
+      ],
+      "matched_exact": [
+        "温度廓线",
+        "降雨",
+        "降雪",
+        "冰雹"
+      ],
+      "strict_exact": true,
+      "matched_normalized": [
+        "温度廓线",
+        "降雨",
+        "降雪",
+        "冰雹"
+      ],
+      "strict_normalized": true,
+      "matched_fact_check": [
+        "温度廓线",
+        "降雨",
+        "降雪",
+        "冰雹"
+      ],
+      "strict_fact_check": true
+    },
+    {
+      "id": "Q50",
+      "question": "气象问答 Agent 的知识底座由哪些部分组成？",
+      "retrieval_hit": true,
+      "top_docs": [
+        "D36",
+        "real_season_秋季",
+        "real_season_春季"
+      ],
+      "answer_points": [
+        "本体库",
+        "知识词典",
+        "关系图",
+        "RAG"
+      ],
+      "matched_exact": [
+        "本体库",
+        "关系图",
+        "RAG"
+      ],
+      "strict_exact": false,
+      "matched_normalized": [
+        "本体库",
+        "关系图",
+        "RAG"
+      ],
+      "strict_normalized": false,
+      "matched_fact_check": [
+        "本体库",
+        "关系图",
+        "RAG"
+      ],
+      "strict_fact_check": false
+    }
+  ]
+}

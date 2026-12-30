@@ -1,0 +1,137 @@
+{
+  "dataset": "data/real_observations.csv（中国地面站点真实逐日观测，2013-2017）",
+  "source": "https://github.com/Youcout/weather_prediction",
+  "task": "连续 7 天 × 6 要素 -> 次日天气现象 5 分类",
+  "features": [
+    "temperature",
+    "pressure",
+    "humidity",
+    "wind_speed",
+    "visibility",
+    "rain20"
+  ],
+  "classes": [
+    "rain",
+    "fog",
+    "clear",
+    "cloudy",
+    "haze"
+  ],
+  "seq_len": 7,
+  "split": "train < 2017-01-01, test >= 2017-01-01（按时间顺序，无未来泄漏）",
+  "train_samples": 78543,
+  "test_samples": 19727,
+  "train_class_distribution": {
+    "fog": 28620,
+    "rain": 24457,
+    "haze": 2790,
+    "cloudy": 9048,
+    "clear": 13628
+  },
+  "test_class_distribution": {
+    "fog": 6396,
+    "rain": 6128,
+    "clear": 4103,
+    "cloudy": 2448,
+    "haze": 652
+  },
+  "baselines": {
+    "majority_class": {
+      "label": "fog",
+      "accuracy": 0.3242,
+      "macro_f1": 0.0979
+    },
+    "persistence_previous_day": {
+      "accuracy": 0.5413,
+      "macro_f1": 0.5056
+    }
+  },
+  "rnn": {
+    "hidden_dim": 24,
+    "epochs": 18,
+    "batch_size": 2048,
+    "lr": 0.004,
+    "test_accuracy": 0.6363,
+    "test_macro_f1": 0.538,
+    "gain_over_majority": 0.3121,
+    "gain_over_persistence": 0.095,
+    "per_class": {
+      "rain": {
+        "precision": 0.7378,
+        "recall": 0.6919,
+        "f1": 0.7141,
+        "support": 6128
+      },
+      "fog": {
+        "precision": 0.5868,
+        "recall": 0.8673,
+        "f1": 0.7,
+        "support": 6396
+      },
+      "clear": {
+        "precision": 0.581,
+        "recall": 0.4056,
+        "f1": 0.4777,
+        "support": 4103
+      },
+      "cloudy": {
+        "precision": 0.7124,
+        "recall": 0.3926,
+        "f1": 0.5062,
+        "support": 2448
+      },
+      "haze": {
+        "precision": 0.449,
+        "recall": 0.2163,
+        "f1": 0.2919,
+        "support": 652
+      }
+    },
+    "confusion_matrix": {
+      "rows_true_cols_pred": [
+        "rain",
+        "fog",
+        "clear",
+        "cloudy",
+        "haze"
+      ],
+      "matrix": [
+        [
+          4240,
+          1641,
+          161,
+          75,
+          11
+        ],
+        [
+          709,
+          5547,
+          107,
+          27,
+          6
+        ],
+        [
+          633,
+          1504,
+          1664,
+          245,
+          57
+        ],
+        [
+          149,
+          396,
+          843,
+          961,
+          99
+        ],
+        [
+          16,
+          365,
+          89,
+          41,
+          141
+        ]
+      ]
+    }
+  }
+}

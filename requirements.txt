@@ -1,0 +1,10 @@
+# 核心运行零第三方依赖（仅用 Python 标准库 + NumPy）
+numpy>=1.24
+
+# 可选：安装后 HTTP API 自动切换为 FastAPI，并支持 uvicorn 启动
+# fastapi>=0.110
+# uvicorn>=0.29
+# pydantic>=2.0
+
+# 可选：配置 LLM_API_KEY 后自动调用 OpenAI 兼容接口（requests 通常由环境预装）
+# requests>=2.28

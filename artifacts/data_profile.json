@@ -1,0 +1,94 @@
+{
+  "source": "https://github.com/Youcout/weather_prediction (datasets/weather.csv)",
+  "raw_file": "data/raw/weather_raw.csv",
+  "clean_file": "data/real_observations.csv",
+  "raw_rows": 102655,
+  "duplicate_date_station_dropped": 15,
+  "core_missing_dropped": 517,
+  "clean_rows": 102123,
+  "stations": 58,
+  "cities": {
+    "重庆市": 56714,
+    "北京市": 27246,
+    "上海市": 18163
+  },
+  "date_min": "2013-01-01",
+  "date_max": "2017-12-31",
+  "sentinel_or_outlier_drops_per_field": {
+    "wind_direction": 49981,
+    "rain08": 4252,
+    "rain20": 3983,
+    "humidity": 290,
+    "cloud": 61968,
+    "temperature": 283,
+    "pressure": 501,
+    "visibility": 2525,
+    "wind_speed": 13
+  },
+  "label_distribution": {
+    "cloudy": 11825,
+    "clear": 18812,
+    "fog": 36404,
+    "rain": 31524,
+    "haze": 3558
+  },
+  "phenomena_distribution": {
+    "sunny": 24724,
+    "cloudy": 37576,
+    "fog": 62907,
+    "rain": 31044,
+    "haze": 7660,
+    "snow": 1523,
+    "thunder": 1063,
+    "lightning": 1131,
+    "wind": 1081,
+    "hail": 251,
+    "dust": 208
+  },
+  "numeric_summary": {
+    "temperature": {
+      "count": 102123,
+      "mean": 16.587,
+      "std": 9.187,
+      "min": -19.0,
+      "max": 36.5
+    },
+    "pressure": {
+      "count": 102123,
+      "mean": 987.717,
+      "std": 26.533,
+      "min": 906.8,
+      "max": 1041.3
+    },
+    "humidity": {
+      "count": 102123,
+      "mean": 71.065,
+      "std": 17.914,
+      "min": 7.0,
+      "max": 100.0
+    },
+    "wind_speed": {
+      "count": 102123,
+      "mean": 3.835,
+      "std": 1.708,
+      "min": 0.0,
+      "max": 17.8
+    },
+    "visibility": {
+      "count": 99908,
+      "mean": 5939.273,
+      "std": 6743.163,
+      "min": 0.0,
+      "max": 50000.0
+    },
+    "rain20": {
+      "count": 98154,
+      "mean": 3.088,
+      "std": 10.069,
+      "min": 0.0,
+      "max": 268.4
+    }
+  },
+  "real_corpus_docs": 21,
+  "real_eval_questions": 15
+}

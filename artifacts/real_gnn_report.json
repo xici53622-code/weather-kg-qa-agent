@@ -1,0 +1,346 @@
+{
+  "dataset": "data/real_observations.csv（真实观测统计构图）",
+  "source": "https://github.com/Youcout/weather_prediction",
+  "node_count": 72,
+  "node_types": {
+    "station": 58,
+    "city": 3,
+    "phenomenon": 6,
+    "element": 5
+  },
+  "edge_rules": {
+    "station_to_city": "站点所属城市",
+    "station_to_phenomenon": "出现率提升>=1.25且样本数>=50（全局出现率：{'降雨': 0.30398636937810286, '大雾': 0.6159924796568843, '多云': 0.36794845431489476, '晴': 0.24210021248886146, '霾': 0.07500758888790968, '雷暴': 0.01040901657804804}）",
+    "element_to_phenomenon": "Cohen's d >= 0.20"
+  },
+  "train_edges": 152,
+  "test_edges": 17,
+  "negative_test_edges": 51,
+  "auc": 0.8558,
+  "hit_at_1": 0.5294,
+  "mrr": 0.7255,
+  "ranking_note": "候选集为 6 类天气现象节点，故采用 Hit@1 与 MRR（Hit@10 恒为 1 无区分度）",
+  "top_station_associations": [
+    {
+      "station": "北京",
+      "city": "北京市",
+      "phenomenon": "霾",
+      "count": 577,
+      "rate": 0.3179,
+      "global_rate": 0.075,
+      "lift": 4.238
+    },
+    {
+      "station": "高塘上升街",
+      "city": "重庆市",
+      "phenomenon": "晴",
+      "count": 599,
+      "rate": 1.0,
+      "global_rate": 0.2421,
+      "lift": 4.131
+    },
+    {
+      "station": "城东南北台",
+      "city": "重庆市",
+      "phenomenon": "晴",
+      "count": 794,
+      "rate": 1.0,
+      "global_rate": 0.2421,
+      "lift": 4.131
+    },
+    {
+      "station": "南川城市站",
+      "city": "重庆市",
+      "phenomenon": "晴",
+      "count": 812,
+      "rate": 1.0,
+      "global_rate": 0.2421,
+      "lift": 4.131
+    },
+    {
+      "station": "朝阳",
+      "city": "北京市",
+      "phenomenon": "霾",
+      "count": 504,
+      "rate": 0.2769,
+      "global_rate": 0.075,
+      "lift": 3.692
+    },
+    {
+      "station": "通州",
+      "city": "北京市",
+      "phenomenon": "霾",
+      "count": 500,
+      "rate": 0.2753,
+      "global_rate": 0.075,
+      "lift": 3.671
+    },
+    {
+      "station": "房山",
+      "city": "北京市",
+      "phenomenon": "霾",
+      "count": 448,
+      "rate": 0.2467,
+      "global_rate": 0.075,
+      "lift": 3.289
+    },
+    {
+      "station": "昌平",
+      "city": "北京市",
+      "phenomenon": "霾",
+      "count": 441,
+      "rate": 0.2428,
+      "global_rate": 0.075,
+      "lift": 3.238
+    },
+    {
+      "station": "大兴",
+      "city": "北京市",
+      "phenomenon": "霾",
+      "count": 424,
+      "rate": 0.2335,
+      "global_rate": 0.075,
+      "lift": 3.113
+    },
+    {
+      "station": "延庆",
+      "city": "北京市",
+      "phenomenon": "霾",
+      "count": 404,
+      "rate": 0.2226,
+      "global_rate": 0.075,
+      "lift": 2.968
+    },
+    {
+      "station": "丰台",
+      "city": "北京市",
+      "phenomenon": "霾",
+      "count": 367,
+      "rate": 0.2021,
+      "global_rate": 0.075,
+      "lift": 2.694
+    },
+    {
+      "station": "门头沟",
+      "city": "北京市",
+      "phenomenon": "霾",
+      "count": 316,
+      "rate": 0.174,
+      "global_rate": 0.075,
+      "lift": 2.32
+    },
+    {
+      "station": "顺义",
+      "city": "北京市",
+      "phenomenon": "霾",
+      "count": 314,
+      "rate": 0.173,
+      "global_rate": 0.075,
+      "lift": 2.306
+    },
+    {
+      "station": "怀柔",
+      "city": "北京市",
+      "phenomenon": "霾",
+      "count": 306,
+      "rate": 0.1686,
+      "global_rate": 0.075,
+      "lift": 2.248
+    },
+    {
+      "station": "密云",
+      "city": "北京市",
+      "phenomenon": "霾",
+      "count": 299,
+      "rate": 0.1646,
+      "global_rate": 0.075,
+      "lift": 2.195
+    }
+  ],
+  "element_associations": [
+    {
+      "element": "能见度",
+      "phenomenon": "大雾",
+      "cohens_d": -1.411,
+      "phenomenon_mean": 2800.72,
+      "other_mean": 11274.12,
+      "direction": "偏低"
+    },
+    {
+      "element": "湿度",
+      "phenomenon": "大雾",
+      "cohens_d": 1.286,
+      "phenomenon_mean": 78.84,
+      "other_mean": 58.6,
+      "direction": "偏高"
+    },
+    {
+      "element": "湿度",
+      "phenomenon": "降雨",
+      "cohens_d": 1.159,
+      "phenomenon_mean": 83.13,
+      "other_mean": 65.79,
+      "direction": "偏高"
+    },
+    {
+      "element": "湿度",
+      "phenomenon": "晴",
+      "cohens_d": -0.906,
+      "phenomenon_mean": 59.3,
+      "other_mean": 74.82,
+      "direction": "偏低"
+    },
+    {
+      "element": "能见度",
+      "phenomenon": "晴",
+      "cohens_d": 0.757,
+      "phenomenon_mean": 10050.74,
+      "other_mean": 4743.04,
+      "direction": "偏高"
+    },
+    {
+      "element": "湿度",
+      "phenomenon": "霾",
+      "cohens_d": -0.756,
+      "phenomenon_mean": 59.17,
+      "other_mean": 72.03,
+      "direction": "偏低"
+    },
+    {
+      "element": "气压",
+      "phenomenon": "霾",
+      "cohens_d": 0.748,
+      "phenomenon_mean": 1004.2,
+      "other_mean": 986.38,
+      "direction": "偏高"
+    },
+    {
+      "element": "温度",
+      "phenomenon": "雷暴",
+      "cohens_d": 0.694,
+      "phenomenon_mean": 21.91,
+      "other_mean": 16.53,
+      "direction": "偏高"
+    },
+    {
+      "element": "湿度",
+      "phenomenon": "雷暴",
+      "cohens_d": 0.688,
+      "phenomenon_mean": 81.2,
+      "other_mean": 70.96,
+      "direction": "偏高"
+    },
+    {
+      "element": "能见度",
+      "phenomenon": "降雨",
+      "cohens_d": -0.521,
+      "phenomenon_mean": 3726.42,
+      "other_mean": 6936.69,
+      "direction": "偏低"
+    },
+    {
+      "element": "风速",
+      "phenomenon": "雷暴",
+      "cohens_d": 0.511,
+      "phenomenon_mean": 4.84,
+      "other_mean": 3.82,
+      "direction": "偏高"
+    },
+    {
+      "element": "气压",
+      "phenomenon": "雷暴",
+      "cohens_d": -0.464,
+      "phenomenon_mean": 976.18,
+      "other_mean": 987.84,
+      "direction": "偏低"
+    },
+    {
+      "element": "温度",
+      "phenomenon": "霾",
+      "cohens_d": -0.428,
+      "phenomenon_mean": 12.68,
+      "other_mean": 16.9,
+      "direction": "偏低"
+    },
+    {
+      "element": "能见度",
+      "phenomenon": "霾",
+      "cohens_d": -0.4,
+      "phenomenon_mean": 3859.4,
+      "other_mean": 6111.96,
+      "direction": "偏低"
+    },
+    {
+      "element": "湿度",
+      "phenomenon": "多云",
+      "cohens_d": -0.375,
+      "phenomenon_mean": 66.88,
+      "other_mean": 73.5,
+      "direction": "偏低"
+    },
+    {
+      "element": "温度",
+      "phenomenon": "多云",
+      "cohens_d": -0.349,
+      "phenomenon_mean": 14.53,
+      "other_mean": 17.79,
+      "direction": "偏低"
+    },
+    {
+      "element": "气压",
+      "phenomenon": "多云",
+      "cohens_d": 0.344,
+      "phenomenon_mean": 993.48,
+      "other_mean": 984.36,
+      "direction": "偏高"
+    },
+    {
+      "element": "风速",
+      "phenomenon": "大雾",
+      "cohens_d": -0.335,
+      "phenomenon_mean": 3.61,
+      "other_mean": 4.19,
+      "direction": "偏低"
+    },
+    {
+      "element": "气压",
+      "phenomenon": "大雾",
+      "cohens_d": -0.331,
+      "phenomenon_mean": 984.34,
+      "other_mean": 993.13,
+      "direction": "偏低"
+    },
+    {
+      "element": "温度",
+      "phenomenon": "晴",
+      "cohens_d": -0.294,
+      "phenomenon_mean": 14.37,
+      "other_mean": 17.3,
+      "direction": "偏低"
+    },
+    {
+      "element": "气压",
+      "phenomenon": "晴",
+      "cohens_d": 0.278,
+      "phenomenon_mean": 993.43,
+      "other_mean": 985.89,
+      "direction": "偏高"
+    },
+    {
+      "element": "气压",
+      "phenomenon": "降雨",
+      "cohens_d": -0.24,
+      "phenomenon_mean": 983.37,
+      "other_mean": 989.62,
+      "direction": "偏低"
+    },
+    {
+      "element": "风速",
+      "phenomenon": "霾",
+      "cohens_d": 0.203,
+      "phenomenon_mean": 4.16,
+      "other_mean": 3.81,
+      "direction": "偏高"
+    }
+  ]
+}

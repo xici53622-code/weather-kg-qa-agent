@@ -1,0 +1,174 @@
+{
+  "description": "基于真实观测统计生成的评测题（答案由数据计算得出）",
+  "questions": [
+    {
+      "id": "rq01",
+      "question": "真实观测数据覆盖哪些城市、多少个站点、共多少条记录？",
+      "answer_points": [
+        "102123 条",
+        "58 个站点",
+        "北京",
+        "上海",
+        "重庆"
+      ],
+      "reference_docs": [
+        "real_overview"
+      ]
+    },
+    {
+      "id": "rq02",
+      "question": "真实观测中平均温度、平均气压、平均湿度分别是多少？",
+      "answer_points": [
+        "16.587",
+        "987.717",
+        "71.065"
+      ],
+      "reference_docs": [
+        "real_overview"
+      ]
+    },
+    {
+      "id": "rq_city_北京市",
+      "question": "真实观测中北京市的大雾出现率和降雨出现率分别是多少？",
+      "answer_points": [
+        "大雾出现率 36.19%",
+        "降雨出现率 16.98%"
+      ],
+      "reference_docs": [
+        "real_city_北京市"
+      ]
+    },
+    {
+      "id": "rq_city_ext_北京市",
+      "question": "北京市观测到的极端最高温度和极端最低温度是多少？",
+      "answer_points": [
+        "33.4",
+        "-19.0"
+      ],
+      "reference_docs": [
+        "real_city_北京市"
+      ]
+    },
+    {
+      "id": "rq_city_上海市",
+      "question": "真实观测中上海市的大雾出现率和降雨出现率分别是多少？",
+      "answer_points": [
+        "大雾出现率 61.12%",
+        "降雨出现率 33.51%"
+      ],
+      "reference_docs": [
+        "real_city_上海市"
+      ]
+    },
+    {
+      "id": "rq_city_ext_上海市",
+      "question": "上海市观测到的极端最高温度和极端最低温度是多少？",
+      "answer_points": [
+        "35.4",
+        "-6.7"
+      ],
+      "reference_docs": [
+        "real_city_上海市"
+      ]
+    },
+    {
+      "id": "rq_city_重庆市",
+      "question": "真实观测中重庆市的大雾出现率和降雨出现率分别是多少？",
+      "answer_points": [
+        "大雾出现率 73.96%",
+        "降雨出现率 35.85%"
+      ],
+      "reference_docs": [
+        "real_city_重庆市"
+      ]
+    },
+    {
+      "id": "rq_city_ext_重庆市",
+      "question": "重庆市观测到的极端最高温度和极端最低温度是多少？",
+      "answer_points": [
+        "36.5",
+        "-4.2"
+      ],
+      "reference_docs": [
+        "real_city_重庆市"
+      ]
+    },
+    {
+      "id": "rq_season_春季",
+      "question": "真实观测中春季的平均温度和降雨出现率是多少？",
+      "answer_points": [
+        "平均温度 16.83 摄氏度",
+        "降雨出现率 32.18%"
+      ],
+      "reference_docs": [
+        "real_season_春季"
+      ]
+    },
+    {
+      "id": "rq_season_夏季",
+      "question": "真实观测中夏季的平均温度和降雨出现率是多少？",
+      "answer_points": [
+        "平均温度 26.77 摄氏度",
+        "降雨出现率 33.89%"
+      ],
+      "reference_docs": [
+        "real_season_夏季"
+      ]
+    },
+    {
+      "id": "rq_season_秋季",
+      "question": "真实观测中秋季的平均温度和降雨出现率是多少？",
+      "answer_points": [
+        "平均温度 17.04 摄氏度",
+        "降雨出现率 34.3%"
+      ],
+      "reference_docs": [
+        "real_season_秋季"
+      ]
+    },
+    {
+      "id": "rq_season_冬季",
+      "question": "真实观测中冬季的平均温度和降雨出现率是多少？",
+      "answer_points": [
+        "平均温度 5.46 摄氏度",
+        "降雨出现率 21.05%"
+      ],
+      "reference_docs": [
+        "real_season_冬季"
+      ]
+    },
+    {
+      "id": "rq_assoc_rain",
+      "question": "降雨日的平均湿度和平均能见度分别是多少？",
+      "answer_points": [
+        "平均湿度 83.13%",
+        "平均能见度 3726.42 米"
+      ],
+      "reference_docs": [
+        "real_assoc_rain"
+      ]
+    },
+    {
+      "id": "rq_assoc_fog",
+      "question": "大雾日的平均湿度和平均能见度分别是多少？",
+      "answer_points": [
+        "平均湿度 78.84%",
+        "平均能见度 2800.72 米"
+      ],
+      "reference_docs": [
+        "real_assoc_fog"
+      ]
+    },
+    {
+      "id": "rq_assoc_haze",
+      "question": "霾日的平均湿度和平均能见度分别是多少？",
+      "answer_points": [
+        "平均湿度 59.17%",
+        "平均能见度 3859.4 米"
+      ],
+      "reference_docs": [
+        "real_assoc_haze"
+      ]
+    }
+  ]
+}

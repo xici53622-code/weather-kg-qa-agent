@@ -1,0 +1,212 @@
+{
+  "project": "气象知识图谱与智能问答系统（真实观测数据版）",
+  "data_source": "https://github.com/Youcout/weather_prediction (datasets/weather.csv)",
+  "data": {
+    "raw_rows": 102655,
+    "clean_rows": 102123,
+    "stations": 58,
+    "cities": {
+      "重庆市": 56714,
+      "北京市": 27246,
+      "上海市": 18163
+    },
+    "date_range": [
+      "2013-01-01",
+      "2017-12-31"
+    ],
+    "label_distribution": {
+      "cloudy": 11825,
+      "clear": 18812,
+      "fog": 36404,
+      "rain": 31524,
+      "haze": 3558
+    }
+  },
+  "knowledge_base": {
+    "entity_count": 62,
+    "entity_types": {
+      "气象要素": 11,
+      "天气现象": 13,
+      "成因机制": 14,
+      "时空条件": 9,
+      "预警影响": 11,
+      "观测手段": 4
+    },
+    "relation_count": 116,
+    "relation_types": {
+      "需要": 9,
+      "导致": 40,
+      "伴随": 23,
+      "形成于": 3,
+      "属于": 8,
+      "抑制": 1,
+      "旺盛于": 2,
+      "发生于": 2,
+      "指示": 5,
+      "监测": 11,
+      "影响": 3,
+      "预警": 5,
+      "常见于": 2,
+      "预测": 2
+    },
+    "doc_count": 57,
+    "test_edge_count": 12,
+    "triples_per_entity": 1.87
+  },
+  "embedding": {
+    "vocab_size": 622,
+    "dim": 32
+  },
+  "qa_knowledge_50": {
+    "question_count": 50,
+    "top_k": 3,
+    "retrieval_hit_rate": 0.88,
+    "answer_point_coverage": 0.9408,
+    "strict_accuracy": 0.84,
+    "mode": "offline_evidence_extraction",
+    "scoring": "exact_substring",
+    "note": "离线模式按证据句覆盖答案要点自动评分；配置 LLM_API_KEY 后可切换为模型生成回答；normalized 口径去除 Markdown/千分位/空白后再匹配"
+  },
+  "qa_real_data_15": {
+    "question_count": 15,
+    "top_k": 3,
+    "retrieval_hit_rate": 1.0,
+    "answer_point_coverage": 1.0,
+    "strict_accuracy": 1.0,
+    "mode": "offline_evidence_extraction",
+    "scoring": "exact_substring",
+    "note": "离线模式按证据句覆盖答案要点自动评分；配置 LLM_API_KEY 后可切换为模型生成回答；normalized 口径去除 Markdown/千分位/空白后再匹配"
+  },
+  "rnn_real": {
+    "task": "连续 7 天 × 6 要素 -> 次日天气现象 5 分类",
+    "split": "train < 2017-01-01, test >= 2017-01-01（按时间顺序，无未来泄漏）",
+    "train_samples": 78543,
+    "test_samples": 19727,
+    "baselines": {
+      "majority_class": {
+        "label": "fog",
+        "accuracy": 0.3242,
+        "macro_f1": 0.0979
+      },
+      "persistence_previous_day": {
+        "accuracy": 0.5413,
+        "macro_f1": 0.5056
+      }
+    },
+    "test_accuracy": 0.6363,
+    "test_macro_f1": 0.538,
+    "gain_over_persistence": 0.095
+  },
+  "gnn_real": {
+    "node_count": 72,
+    "node_types": {
+      "station": 58,
+      "city": 3,
+      "phenomenon": 6,
+      "element": 5
+    },
+    "train_edges": 152,
+    "test_edges": 17,
+    "auc": 0.8558,
+    "hit_at_1": 0.5294,
+    "mrr": 0.7255,
+    "top_element_associations": [
+      {
+        "element": "能见度",
+        "phenomenon": "大雾",
+        "cohens_d": -1.411,
+        "phenomenon_mean": 2800.72,
+        "other_mean": 11274.12,
+        "direction": "偏低"
+      },
+      {
+        "element": "湿度",
+        "phenomenon": "大雾",
+        "cohens_d": 1.286,
+        "phenomenon_mean": 78.84,
+        "other_mean": 58.6,
+        "direction": "偏高"
+      },
+      {
+        "element": "湿度",
+        "phenomenon": "降雨",
+        "cohens_d": 1.159,
+        "phenomenon_mean": 83.13,
+        "other_mean": 65.79,
+        "direction": "偏高"
+      },
+      {
+        "element": "湿度",
+        "phenomenon": "晴",
+        "cohens_d": -0.906,
+        "phenomenon_mean": 59.3,
+        "other_mean": 74.82,
+        "direction": "偏低"
+      },
+      {
+        "element": "能见度",
+        "phenomenon": "晴",
+        "cohens_d": 0.757,
+        "phenomenon_mean": 10050.74,
+        "other_mean": 4743.04,
+        "direction": "偏高"
+      },
+      {
+        "element": "湿度",
+        "phenomenon": "霾",
+        "cohens_d": -0.756,
+        "phenomenon_mean": 59.17,
+        "other_mean": 72.03,
+        "direction": "偏低"
+      }
+    ],
+    "top_station_associations": [
+      {
+        "station": "北京",
+        "city": "北京市",
+        "phenomenon": "霾",
+        "count": 577,
+        "rate": 0.3179,
+        "global_rate": 0.075,
+        "lift": 4.238
+      },
+      {
+        "station": "高塘上升街",
+        "city": "重庆市",
+        "phenomenon": "晴",
+        "count": 599,
+        "rate": 1.0,
+        "global_rate": 0.2421,
+        "lift": 4.131
+      },
+      {
+        "station": "城东南北台",
+        "city": "重庆市",
+        "phenomenon": "晴",
+        "count": 794,
+        "rate": 1.0,
+        "global_rate": 0.2421,
+        "lift": 4.131
+      },
+      {
+        "station": "南川城市站",
+        "city": "重庆市",
+        "phenomenon": "晴",
+        "count": 812,
+        "rate": 1.0,
+        "global_rate": 0.2421,
+        "lift": 4.131
+      },
+      {
+        "station": "朝阳",
+        "city": "北京市",
+        "phenomenon": "霾",
+        "count": 504,
+        "rate": 0.2769,
+        "global_rate": 0.075,
+        "lift": 3.692
+      }
+    ]
+  },
+  "llm_mode": "offline_evidence_extraction"
+}
